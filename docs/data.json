@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 01:07",
-  "message": "🌤️ Weer vir vandag\n\n🌅 Son op: 05:31\n🌇 Son sak: 19:52\n\n🌡️ Min: 20.1°C\n🌡️ Max: 32.2°C\n\n🌧️ Reën kans: 17%\n🌧️ Reën totaal: 0.0 mm\n\n⏱️ Reën kans volgende 30 min: 8% (0.00 mm)\n\n💨 Wind: 20.4 km/h W\n☀️ UV Index: 9.70",
+  "updated_at": "2026-12-19 04:00",
+  "message": "🌤️ Weer vir vandag\n\n🌅 Son op: 05:31\n🌇 Son sak: 19:52\n\n🌡️ Min: 20.1°C\n🌡️ Max: 32.2°C\n\n🌧️ Reën kans: 17%\n🌧️ Reën totaal: 0.0 mm\n\n⏱️ Reën kans volgende 30 min: 8% (0.00 mm)\n\n💨 Wind: 20.4 km/h W\n☀️ UV Index: 9.65",
   "next30_rain_prob": 8,
   "next30_rain_mm": 0.0,
   "week": [
@@ -12,7 +12,7 @@
       "rain_mm": 0.0,
       "wind_kmh": 20.4,
       "wind_dir": "W",
-      "uv": 9.7,
+      "uv": 9.65,
       "sunrise": "05:31",
       "sunset": "19:52"
     },
@@ -24,7 +24,7 @@
       "rain_mm": 0.0,
       "wind_kmh": 22.7,
       "wind_dir": "W",
-      "uv": 6.95,
+      "uv": 8.0,
       "sunrise": "05:32",
       "sunset": "19:53"
     },
@@ -36,7 +36,7 @@
       "rain_mm": 0.1,
       "wind_kmh": 22.2,
       "wind_dir": "W",
-      "uv": 9.65,
+      "uv": 9.75,
       "sunrise": "05:32",
       "sunset": "19:53"
     },
@@ -72,7 +72,7 @@
       "rain_mm": 0.0,
       "wind_kmh": 33.4,
       "wind_dir": "SE",
-      "uv": 9.65,
+      "uv": 9.6,
       "sunrise": "05:34",
       "sunset": "19:55"
     },
@@ -84,7 +84,7 @@
       "rain_mm": 0.0,
       "wind_kmh": 27.1,
       "wind_dir": "S",
-      "uv": 9.7,
+      "uv": 9.6,
       "sunrise": "05:34",
       "sunset": "19:55"
     }
